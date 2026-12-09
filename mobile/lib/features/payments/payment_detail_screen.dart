@@ -10,6 +10,16 @@ import '../../core/widgets.dart';
 
 final paymentProvider = FutureProvider.autoDispose.family<Map<String, dynamic>, int>((ref, id) => ref.read(apiProvider).get('/payments/$id'));
 
+/// A payment's status in words (the API sends the stored value, e.g. fully_allocated).
+const paymentStatuses = {
+  'fully_allocated': 'Fully allocated',
+  'partially_allocated': 'Partly allocated',
+  'unallocated': 'Not allocated yet',
+  'cancelled': 'Cancelled',
+};
+
+String paymentStatusLabel(Object? status) => paymentStatuses[status] ?? '${status ?? '—'}'.replaceAll('_', ' ');
+
 class PaymentDetailScreen extends ConsumerStatefulWidget {
   const PaymentDetailScreen({super.key, required this.id});
   final int id;
@@ -52,7 +62,7 @@ class _PaymentDetailScreenState extends ConsumerState<PaymentDetailScreen> {
               InfoRow('Date', date(p['payment_date'] as String?)),
               InfoRow('Method', p['method_label'] as String?),
               InfoRow('Reference', p['reference'] as String?),
-              InfoRow('Status', '${p['status']}'),
+              InfoRow('Status', paymentStatusLabel(p['status'])),
               if (toNum(p['unallocated']) > 0) InfoRow('Kept as advance payment', ugx(toNum(p['unallocated'])), bold: true),
             ]),
             const SizedBox(height: 12),

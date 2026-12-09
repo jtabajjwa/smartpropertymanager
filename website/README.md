@@ -63,6 +63,12 @@ Bump `version:` in `mobile/pubspec.yaml` (the number after `+` must go up) and
 uploads only that site's APK, and only when it changed (it keeps a `.sha256` beside it).
 The USSD code shown on the page is `ussd_code` in `config.php`.
 
+## Video guides page (`guides.php`)
+
+A timeline from landlord sign-up to the first rent payment, each step with its how-to videos, plus a "More guides" section. Share it as `https://www.primoraproptech.com/guides.php`, or link to one step with `#signup`, `#estate`, `#units`, `#tenant`, `#lease`, `#invoices`, `#tenant-pay` (and `#subscription`, `#cash`, `#tenant-signin`, `#tenant-bills`, `#issue`).
+
+Set the links in `config.php` under `videos`: one `computer` and one `phone` link per topic. Paste a Google Drive share link (sharing must be "Anyone with the link") or a YouTube link and it plays in a pop-up on the page; any other link opens in a new tab. An empty link hides its button ("Video coming soon" when both are empty). The step wording is in `guides.php`; its styles and script are `assets/css/guides.css` and `assets/js/guides.js` (bump their `?v=` in `guides.php` after changing them).
+
 ## Notes
 
 - If the Primora app will live on the same hosting under a subdomain (e.g. `app.yourdomain.com`), it needs its own document root pointing at the app's `public/` folder. Keep it separate from this site's `public_html`.

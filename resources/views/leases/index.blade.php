@@ -369,7 +369,7 @@
                             </div>
                             <div>
                                 <x-label>Required Upfront Periods</x-label>
-                                <x-input type="number" name="required_upfront_periods" placeholder="1" />
+                                <x-input type="number" name="required_upfront_periods" value="{{ old('required_upfront_periods', 1) }}" min="1" step="1" />
                             </div>
                         </div>
                         <div>

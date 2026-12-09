@@ -38,6 +38,63 @@ $config = [
     'android_apk_staging' => 'downloads/primora-staging.apk',
     'android_version'     => '1.0.0',
 
+    // How-to videos shown on guides.php (the step-by-step page).
+    // Paste each video's share link: Google Drive ("Share" → "Anyone with the link"
+    // → "Copy link") or YouTube. 'computer' is the website version, 'phone' the app
+    // version. Leave a link empty ('') and its button is hidden.
+    'videos' => [
+        // The onboarding timeline, in order
+        'signup'         => [
+            'computer' => 'https://drive.google.com/file/d/1fl3_lrONiDmLlb2DVjuAlMGRu21Zoo9r/view?usp=drive_link', 
+            'phone' => 'https://drive.google.com/file/d/1Pgj9rFtNVnGZ-x-6piNUbjY9xx1RoTQF/view?usp=drive_link'
+            ],  // 1. Landlord signs up
+        'estate'         => [
+            'computer' => 'https://drive.google.com/file/d/1wxDPizHXoDs4u6LuglMEeBcu0GthCQrV/view?usp=drive_link', 
+            'phone' => 'https://drive.google.com/file/d/1RS_VG26x8BIOvydv2USZcBqsDItDfrYa/view?usp=drive_link'
+            ],  // 2. Add an estate
+        'units'          => [
+            'computer' => 'https://drive.google.com/file/d/1o9fTwUC8Rg2hmioUuRz04BJDDuOSNsHg/view?usp=drive_link', 
+            'phone' => 'https://drive.google.com/file/d/1T-rt7TfD1mHsqOHyAW-tqWvE1ontoLAm/view?usp=drive_link'
+            ],  // 3. Add units
+        'tenant'         => [
+            'computer' => 'https://drive.google.com/file/d/1y2tWlsYePBxCjMYnoOLJIUrCaxHJ21DH/view?usp=drive_link', 
+            'phone' => 'https://drive.google.com/file/d/1hYSBXmRhcMIxxCOidC53rXHrzqYBZiPf/view?usp=drive_link'
+            ],  // 4. Add a tenant
+        'lease'          => [
+            'computer' => 'https://drive.google.com/file/d/18O3Vdcnhf8ihiidbGugZt0LREUgDjV-9/view?usp=drive_link', 
+            'phone' => 'https://drive.google.com/file/d/15Wys0TNzXhQ7PHMq7QJfdNuQy7HIoDWx/view?usp=drive_link'
+            ],  // 5. Start a lease
+        'invoices'       => [
+            'computer' => 'https://drive.google.com/file/d/1I8fntb2Wih82j094yF2qb5kOA2WAxIN_/view?usp=drive_link', 
+            'phone' => 'https://drive.google.com/file/d/1JlK4M9UUh8HnL7vI_wDT5cJh26O12JOk/view?usp=drive_link'
+            ],  // 6. How invoices are raised
+        'tenant-pay'     => [
+            'computer' => 'https://drive.google.com/file/d/1EmpRoomh-JxkIhOV6dJclxSZKmw9mkxH/view?usp=drive_link', 
+            'phone' => 'https://drive.google.com/file/d/12-7IiNzs76iPbJZJsjteh6HeiOughKXC/view?usp=drive_link'
+            ],  // 7. Tenant pays by mobile money
+        // More guides (below the timeline)
+        'subscription'   => [
+            'computer' => 'https://drive.google.com/file/d/1EtNYYSk9khJFeyrtMBKGSTajXX-fG3cD/view?usp=drive_link', 
+            'phone' => 'https://drive.google.com/file/d/1W6KvBlLgYe9X1A2SvkWH7MeXWTPBg0-Y/view?usp=drive_link'
+            ],  // Pay for your Primora plan
+        'cash'           => [
+            'computer' => 'https://drive.google.com/file/d/1blSX-fwr9tJenGeIppVglJndg82_K_Fm/view?usp=drive_link', 
+            'phone' => 'https://drive.google.com/file/d/1sB7kaZt2EgpQlr5AwZnOb5w-kNJ1ANWp/view?usp=drive_link'
+            ],  // Record a cash payment
+        'tenant-signin'  => [
+            'computer' => 'https://drive.google.com/file/d/1Halp9WB-Ov4en5GGZcwzrVz_QKcNF40Q/view?usp=drive_link', 
+            'phone' => 'https://drive.google.com/file/d/1bakbU9KXfAuozZiTwlqU_4bva360ZHc7/view?usp=drive_link'
+            ],  // Tenant signs in with an SMS code
+        'tenant-bills'   => [
+            'computer' => 'https://drive.google.com/file/d/1iRQrcSvCXwgeA-4CX37lI6m5Unpz-6DS/view?usp=drive_link',
+            'phone' => 'https://drive.google.com/file/d/13_kTyNPAXJlRTjoPWNHgn5N4ZwVtjUi1/view?usp=drive_link'
+            ],  // Tenant views their bills
+        'issue'          => [
+            'computer' => 'https://drive.google.com/file/d/1gVRnio9sd9aA8FuqIKDZPBNkAdLrD0f2/view?usp=drive_link', 
+            'phone' => 'https://drive.google.com/file/d/1tRFlcxsF0Dqn-wfZVJlUN978K-Ya3ZRj/view?usp=drive_link'
+            ],  // Tenant reports an issue, landlord replies
+    ],
+
     // Contact form delivery.
     // mail_to:   inbox that receives enquiries from the contact form.
     // mail_from: must be an address on YOUR hosted domain (e.g. no-reply@yourdomain.com),

@@ -324,6 +324,7 @@ $unitOptions = ['1 – 6 units', '7 – 20 units', '21 – 50 units', 'More than
                 </ul>
             </div>
         </div>
+        <p style="margin-top:36px;"><a class="btn btn-outline-light" href="guides.php"><?= icon('play') ?> Watch each step in a short video</a></p>
     </div>
 </section>
 
@@ -761,6 +762,7 @@ $unitOptions = ['1 – 6 units', '7 – 20 units', '21 – 50 units', 'More than
                     <li><a href="<?= e($apk) ?>" download>Download for Android</a></li>
                     <li><a href="#ussd">Pay by USSD</a></li>
                     <li><a href="#how-it-works">How it works</a></li>
+                    <li><a href="guides.php">Video guides</a></li>
                     <li><a href="#pricing">Pricing</a></li>
                 </ul>
             </div>
